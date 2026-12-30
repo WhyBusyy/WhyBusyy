@@ -1,36 +1,50 @@
-### 안녕하세요 👋
+<a href="https://portfolio.whybusyy.com"><img src="./banner.png" alt="Why so busyy? 바쁜 데는 이유가 있습니다" width="100%"></a>
 
-**유병규 · Web · Product Engineer**
+### 유병규 · 프로덕트 엔지니어(프론트엔드)
 
-> 제품의 문제를 찾아 끝까지 해결합니다. 프론트엔드에서 백엔드, 자동화까지 필요한 만큼 직접 만듭니다.
-> 반복을 없애고, 기준을 코드에 남깁니다.
+**문제를 먼저 찾고, 기어이 자동화하고, 끝까지 고치느라 바쁩니다.**<br>
+약국과 제약사의 B2B 직거래 플랫폼 '플랫팜'의 프론트엔드를 개발합니다. 필요하면 서버와 배포 자동화까지 직접 만듭니다.
 
-🌐 **[Portfolio](https://portfolio.whybusyy.com)** · 🕹️ **[Pixel Portfolio](https://pixel.whybusyy.com)** · ✉️ ybg6152@naver.com · 📍 Seoul
+**[포트폴리오](https://portfolio.whybusyy.com)** · **[픽셀 포트폴리오](https://pixel.whybusyy.com)** · ybg6152@naver.com
 
 ---
 
-### 📈 Impact @ 루멘테라 (2024.05 ~)
+### 바쁜 이유
 
-| 프로젝트 | 임팩트 |
+주식회사 루멘테라 · 2024.05 ~ 현재
+
+| 문제를 먼저 찾고 | |
 | :--- | :--- |
-| QA 자동화 봇 (단독 설계·구축) | PR마다 테스트 자동 실행 · 팀의 PR 게이트로 상시 운영 |
-| 프론트엔드 아키텍처 재설계 | 수백 개 파일 이관 · 규칙 **7개**를 CI 검증으로 고정 |
-| WYSIWYG 에디터 마이그레이션 | 패키지 **2.5GB → 3MB** · 운영 배포 **12분 → 6분** |
-| 자체 CMS 풀스택 단독 (1개월) | 콘텐츠 개발 요청 **3일 1회 → 2주 1회** |
-| 프론트엔드 성능 최적화 (단독) | **FCP 0.6s** · **TBT 10ms** (데스크톱 실측) |
+| [영업 담당자 자동매칭](https://portfolio.whybusyy.com/projects/vendor-matching) | 신규 계약 **90% 이상** 자동 배정 |
+| [자체 CMS 구축](https://portfolio.whybusyy.com/projects/cms-development) | 콘텐츠 개발 요청 **3일 1회 → 2주 1회** · 1개월, 풀스택 단독 개발 |
 
-### 📦 Side Projects & OSS
+| 기어이 자동화하고 | |
+| :--- | :--- |
+| [티켓별 테스트 환경](https://portfolio.whybusyy.com/projects/test-environment) | 버튼 하나로 **약 5분** 만에 전용 환경 생성 |
+| [QA 자동화 봇](https://portfolio.whybusyy.com/projects/qa-automation-bot) | **PR마다** Smoke · Unit · E2E 테스트 자동 실행 |
 
-- ✅ [**facebook/lexical #8214**](https://github.com/facebook/lexical/pull/8214) — merged · LayoutContainerNode import 방식 수정
-- ✅ [**Tencent/BrowserSkill #360**](https://github.com/Tencent/BrowserSkill/pull/360) — merged · 브라우저 확장 팝업 비활성 버튼 안내 문구 추가 (10개 로케일)
-- 📦 [**tiptap-editor-kit**](https://www.npmjs.com/package/tiptap-editor-kit) — Tiptap 기반 WYSIWYG npm 패키지 (React · Vanilla JS 두 entry point)
-- 📱 [**루틴 체크**](https://apps.apple.com/kr/app/%EB%A3%A8%ED%8B%B4-%EC%B2%B4%ED%81%AC-%EB%A7%A4%EC%9D%BC-%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4/id6762101450) — iOS 앱스토어 출시 · Swift WidgetKit 위젯 3종 직접 구현
-- 🎮 [**TUI Games**](https://github.com/WhyBusyy/tui-games) — 터미널 미니게임 4종 · 의존성 0 · 이중 버퍼 차분 렌더러 직접 구현
+| 끝까지 고칩니다 | |
+| :--- | :--- |
+| [디자인 시스템](https://portfolio.whybusyy.com/projects/design-system) | 앱마다 따로 있던 컴포넌트를 **공용 패키지 하나로** 통합 |
+| [WYSIWYG 에디터 마이그레이션](https://portfolio.whybusyy.com/projects/editor-migration) | 에디터 의존성 **2.5GB → 3MB** · 운영 배포 시간 약 50% 단축 |
+| [프론트엔드 성능 최적화](https://portfolio.whybusyy.com/projects/performance-optimization) | 초기 렌더 **0.6초** · 메인스레드 블로킹 **10ms** (데스크톱 실측) |
 
-### 🛠️ Stack
+### 퇴근했는데 또 일합니다
 
-`TypeScript` `Next.js` `React` `NestJS` `Zustand` `TanStack Query` `Tailwind CSS` `Playwright` `GitHub Actions` `AWS` · `Flutter` `React Native`
+- [**커플듀티**](https://apps.apple.com/kr/app/id6831926286) - 교대근무 커플을 위한 공유 달력 앱 (App Store 출시)
+- [**개발자의 타자 연습**](https://type.whybusyy.com) - 알고리즘 코드와 개발 용어를 따라 치는 연습 사이트
+- [**픽셀 포트폴리오**](https://pixel.whybusyy.com) - 서울 골목을 걸으며 보는 게임형 포트폴리오
+- [**http-journey**](https://http-journey.whybusyy.com) - HTTP 요청 하나가 거치는 9단계를 보여 주는 인터랙티브 페이지
+- [**루틴 체크**](https://apps.apple.com/kr/app/id6762101450) - 습관 기록 앱, Swift 위젯 3종 (App Store 출시)
+- [**tiptap-editor-kit**](https://www.npmjs.com/package/tiptap-editor-kit) - Tiptap 기반 에디터 npm 패키지
+- [**TUI Games**](https://github.com/WhyBusyy/tui-games) - 터미널 게임 4종, 외부 의존성 없음
 
----
+**오픈소스 기여** · [facebook/lexical #8214](https://github.com/facebook/lexical/pull/8214) · [Tencent/BrowserSkill #360](https://github.com/Tencent/BrowserSkill/pull/360)
 
-![npm downloads](https://img.shields.io/npm/dt/tiptap-editor-kit?style=for-the-badge&logo=npm&logoColor=white&label=tiptap-editor-kit&color=CB3837)
+### 기술
+
+**프론트엔드** `TypeScript` `Next.js` `React` `Zustand` `TanStack Query` `React Hook Form` `Tailwind CSS`<br>
+**백엔드** `Node.js` `NestJS` `Express` `SQL`<br>
+**인프라·배포** `GitHub Actions` `AWS` `Docker` `Vercel` `Cloudflare Workers`<br>
+**테스트** `Playwright` `Jest` `Testing Library`<br>
+**모바일** `Flutter` `React Native` `Swift`
